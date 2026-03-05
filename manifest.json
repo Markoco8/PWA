@@ -1,0 +1,64 @@
+{
+    "name": "PWA por marco",
+    "short_name": "PWA",
+    "description": "PWA creada en clase de utch",
+    "display": "standalone",
+    "background_color": "#fff",
+    "theme_color": "#007807",
+    "orientation": "portrait-primary",
+    "star_url": "./index.html?utm_source=web_app_manifest",
+    "scope": "./",
+    "lang": "es-MX",
+    "icons": [
+  {
+    "src": "icono_16.png",
+    "sizes": "16x16",
+    "type": "image/png"
+  },
+  {
+    "src": "icono_32.png",
+    "sizes": "32x32",
+    "type": "image/png"
+  },
+  {
+    "src": "icono_64.png",
+    "sizes": "64x64",
+    "type": "image/png"
+  },
+  {
+    "src": "icono_96.png",
+    "sizes": "96x96",
+    "type": "image/png"
+  },
+  {
+    "src": "icono_128.png",
+    "sizes": "128x128",
+    "type": "image/png"
+  },
+  {
+    "src": "icono_192.png",
+    "sizes": "192x192",
+    "type": "image/png"
+  },
+  {
+    "src": "icono_256.png",
+    "sizes": "256x256",
+    "type": "image/png"
+  },
+  {
+    "src": "icono_384.png",
+    "sizes": "384x384",
+    "type": "image/png"
+  },
+  {
+    "src": "icono_512.png",
+    "sizes": "512x512",
+    "type": "image/png"
+  },
+  {
+    "src": "icono_1024.png",
+    "sizes": "1024x1024",
+    "type": "image/png"
+  }
+]
+}

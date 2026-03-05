@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* YO */
+.YO {
+    background: #1e293b;
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.YO h1 {
+    font-size: 2.5rem;
+}
+
+.YO h2 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 25px;
+    background: #38bdf8;
+    color: #000;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* SECCIONES */
+section {
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.experiencia ul {
+    margin-top: 15px;
+}
+
+.experiencia li {
+    margin-bottom: 8px;
+}
+
+/* MULTIMEDIA */
+.multimedia img {
+    width: 100%;
+    max-width: 250px;
+    margin: 10px;
+    border-radius: 5px;
+}
+
+/* MENSAJE */
+.mensaje {
+    background: #e5e7eb;
+    border-radius: 5px;
+}
+
+/* FORMULARIO */
+.contacto form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contacto input,
+.contacto textarea {
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+.contacto button {
+    background: #1e293b;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #111827;
+    color: white;
+}
